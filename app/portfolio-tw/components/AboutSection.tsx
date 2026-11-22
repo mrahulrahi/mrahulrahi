@@ -212,13 +212,13 @@ export default function AboutSection({ about, stats }: AboutSectionProps) {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="lg:col-span-4 flex flex-col items-center justify-center p-6 rounded-3xl bg-zinc-900/50 border border-white/10 backdrop-blur-md relative group overflow-hidden"
         >
-          <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden p-1 bg-linear-to-tr from-emerald-500/40 via-teal-500/20 to-transparent shadow-2xl shadow-emerald-500/10">
+          <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden p-2 bg-linear-to-tr from-emerald-500/40 via-teal-500/20 to-transparent shadow-2xl shadow-emerald-500/10">
             <Image
               src="/rahi.webp"
               alt="Rahul Maurya"
               fill
               sizes="(max-width: 768px) 100vw, 300px"
-              className="object-cover rounded-xl transition-transform duration-500 group-hover:scale-105"
+              className="object-contain rounded-xl transition-transform duration-500 group-hover:scale-105"
             />
           </div>
 

@@ -224,82 +224,82 @@ export default function EducationalCodeBlocks() {
     };
 
     return (
-        <div className="bg-slate-950 text-slate-100 min-h-screen py-16 px-4 sm:px-6 lg:px-8 font-sans">
+        <div className="text-zinc-100 font-sans w-full py-0 px-0">
             <div className="max-w-7xl mx-auto">
                 {/* Header */}
-                <div className="text-center mb-16 relative">
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-10 w-64 h-64 bg-brand-mint/5 rounded-full blur-3xl pointer-events-none" />
-                    <div className="inline-flex items-center gap-2 bg-brand-mint/10 text-brand-mint px-4 py-1.5 rounded-full text-xs font-mono mb-4 border border-brand-mint/20">
+                <div className="text-center mb-12 relative">
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-10 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+                    <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 px-4 py-1.5 rounded-full text-xs font-mono mb-4 border border-emerald-500/20">
                         <Sparkles className="w-3.5 h-3.5" />
                         <span>Interactive Educational Academy</span>
                     </div>
-                    <h1 className="text-4xl md:text-5xl font-display font-bold text-white tracking-wide">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-200 to-zinc-400 tracking-tight">
                         Developer Code Academy
                     </h1>
-                    <p className="text-slate-400 max-w-2xl mx-auto mt-4 text-sm md:text-base leading-relaxed">
+                    <p className="text-zinc-400 max-w-2xl mx-auto mt-4 text-xs sm:text-sm md:text-base leading-relaxed">
                         Master essential programming concepts, data structures, and CSS mechanics with interactive, live-executing simulations.
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                     {/* Left: Interactive Code Navigation */}
-                    <div className="lg:col-span-4 bg-slate-900/40 border border-slate-800/80 rounded-3xl p-5 backdrop-blur-md">
-                        <h2 className="text-xs font-mono text-slate-400 uppercase tracking-widest mb-4 px-1">Concept Matrix</h2>
+                    <div className="lg:col-span-4 bg-zinc-900/60 border border-white/10 rounded-2xl p-4 sm:p-5 backdrop-blur-xl">
+                        <h2 className="text-xs font-mono text-zinc-400 uppercase tracking-widest mb-4 px-1">Concept Matrix</h2>
                         <div className="space-y-2">
                             {TOPICS.map(topic => (
                                 <button
                                     key={topic.id}
                                     onClick={() => setSelectedTopicId(topic.id)}
-                                    className={`w-full text-left p-4 rounded-2xl border transition-all flex flex-col gap-1 group ${
+                                    className={`w-full text-left p-3.5 rounded-xl border transition-all flex flex-col gap-1 group cursor-pointer ${
                                         selectedTopicId === topic.id
-                                            ? 'bg-brand-mint/10 border-brand-mint/40 text-white shadow-[0_0_15px_-3px_rgba(79,209,197,0.1)]'
-                                            : 'bg-slate-950/40 border-transparent hover:bg-slate-900/60 hover:border-slate-800/80 text-slate-400 hover:text-slate-200'
+                                            ? 'bg-emerald-500/10 border-emerald-500/30 text-white shadow-[0_0_15px_-3px_rgba(16,185,129,0.2)]'
+                                            : 'bg-zinc-950/40 border-transparent hover:bg-zinc-800/40 hover:border-white/10 text-zinc-400 hover:text-zinc-200'
                                     }`}
                                 >
                                     <div className="flex items-center justify-between">
-                                        <span className="text-[10px] font-mono bg-slate-950 px-2 py-0.5 rounded border border-slate-800 uppercase tracking-wider text-slate-500 group-hover:text-slate-400">
+                                        <span className="text-[10px] font-mono bg-zinc-950 px-2 py-0.5 rounded border border-white/10 uppercase tracking-wider text-zinc-400 group-hover:text-zinc-300">
                                             {topic.category}
                                         </span>
-                                        <Code2 className={`w-4 h-4 ${selectedTopicId === topic.id ? 'text-brand-mint' : 'text-slate-600'}`} />
+                                        <Code2 className={`w-4 h-4 ${selectedTopicId === topic.id ? 'text-emerald-400' : 'text-zinc-600'}`} />
                                     </div>
-                                    <h3 className="text-sm font-bold tracking-wide mt-2">{topic.title}</h3>
-                                    <p className="text-[11px] text-slate-500 leading-normal line-clamp-2 mt-1">{topic.description}</p>
+                                    <h3 className="text-sm font-bold tracking-tight mt-1.5">{topic.title}</h3>
+                                    <p className="text-[11px] text-zinc-400 leading-normal line-clamp-2 mt-0.5">{topic.description}</p>
                                 </button>
                             ))}
                         </div>
                     </div>
 
                     {/* Right: Code Block and Interactive Runner Playground */}
-                    <div className="lg:col-span-8 space-y-6">
+                    <div className="lg:col-span-8 space-y-5">
                         {/* Topic Header Card */}
-                        <div className="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 backdrop-blur-md">
-                            <h2 className="text-2xl font-bold text-white tracking-wide">{activeTopic.title}</h2>
-                            <p className="text-xs text-slate-400 leading-relaxed mt-2">{activeTopic.description}</p>
+                        <div className="bg-zinc-900/60 border border-white/10 rounded-2xl p-5 sm:p-6 backdrop-blur-xl">
+                            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">{activeTopic.title}</h2>
+                            <p className="text-xs text-zinc-400 leading-relaxed mt-2">{activeTopic.description}</p>
                         </div>
 
                         {/* Interactive Sandbox & Code Pane Grid */}
-                        <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
+                        <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
                             {/* Visual Simulator Pane */}
-                            <div className="bg-slate-900/40 border border-slate-800/80 rounded-3xl overflow-hidden backdrop-blur-md flex flex-col">
-                                <div className="bg-slate-950 border-b border-slate-800 px-5 py-4 flex items-center justify-between">
+                            <div className="bg-zinc-900/60 border border-white/10 rounded-2xl overflow-hidden backdrop-blur-xl flex flex-col shadow-xl">
+                                <div className="bg-zinc-950/80 border-b border-white/10 px-5 py-3.5 flex items-center justify-between">
                                     <div className="flex items-center gap-2">
-                                        <Sliders className="w-4 h-4 text-brand-mint" />
-                                        <span className="text-xs font-mono text-slate-400">Live Simulator</span>
+                                        <Sliders className="w-4 h-4 text-emerald-400" />
+                                        <span className="text-xs font-mono text-zinc-300">Live Simulator</span>
                                     </div>
-                                    <div className="w-2.5 h-2.5 rounded-full bg-brand-mint animate-pulse" />
+                                    <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                                 </div>
 
-                                <div className="p-6 flex-1 flex flex-col justify-center min-h-75">
+                                <div className="p-6 flex-1 flex flex-col justify-center min-h-[300px]">
                                     {/* Bubble Sort Visualizer */}
                                     {activeTopic.id === 'bubble-sort' && (
                                         <div className="space-y-6 w-full">
                                             {/* Array Bars */}
-                                            <div className="flex items-end justify-center gap-3 h-40 bg-slate-950/60 rounded-2xl p-4 border border-slate-800/60">
+                                            <div className="flex items-end justify-center gap-3 h-40 bg-zinc-950/80 rounded-2xl p-4 border border-white/10">
                                                 {(sortingSteps[currentStep] || array).map((value, idx) => (
                                                     <div
                                                         key={idx}
                                                         style={{ height: `${value}%` }}
-                                                        className="w-8 rounded-t-lg bg-linear-to-t from-brand-fern to-brand-mint text-brand-black text-[9px] font-mono font-bold flex items-end justify-center pb-2 transition-all duration-300 shadow-[0_0_10px_rgba(0,220,130,0.15)]"
+                                                        className="w-8 rounded-t-lg bg-gradient-to-t from-emerald-600 to-emerald-400 text-zinc-950 text-[9px] font-mono font-bold flex items-end justify-center pb-2 transition-all duration-300 shadow-[0_0_10px_rgba(16,185,129,0.25)]"
                                                     >
                                                         {value}
                                                     </div>
@@ -312,25 +312,25 @@ export default function EducationalCodeBlocks() {
                                                     <div className="flex items-center gap-2">
                                                         <button
                                                             onClick={() => setIsPlaying(prev => !prev)}
-                                                            className="p-2.5 rounded-xl bg-brand-mint hover:bg-brand-glow text-brand-black font-bold transition-all shadow-md flex items-center justify-center cursor-pointer"
+                                                            className="p-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-zinc-950 font-bold transition-all shadow-md flex items-center justify-center cursor-pointer"
                                                         >
                                                             {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
                                                         </button>
                                                         <button
                                                             onClick={handleResetSort}
-                                                            className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-brand-mint/30 text-slate-400 hover:text-white transition-all cursor-pointer"
+                                                            className="p-2.5 rounded-xl bg-zinc-950 border border-white/10 hover:border-emerald-500/30 text-zinc-400 hover:text-white transition-all cursor-pointer"
                                                             title="Generate Random Array"
                                                         >
                                                             <RotateCcw className="w-4 h-4" />
                                                         </button>
                                                     </div>
-                                                    <span className="text-[10px] font-mono text-slate-400 bg-slate-950 px-3 py-1.5 rounded border border-slate-800">
+                                                    <span className="text-[10px] font-mono text-emerald-400 bg-zinc-950 px-3 py-1.5 rounded-lg border border-white/10">
                                                         STEP {currentStep + 1} / {sortingSteps.length}
                                                     </span>
                                                 </div>
 
                                                 <div className="space-y-1">
-                                                    <div className="flex justify-between text-[9px] font-mono text-slate-500">
+                                                    <div className="flex justify-between text-[9px] font-mono text-zinc-400">
                                                         <span>SPEED CONTROL</span>
                                                         <span>{speed}MS</span>
                                                     </div>
@@ -341,7 +341,7 @@ export default function EducationalCodeBlocks() {
                                                         step="100"
                                                         value={speed}
                                                         onChange={e => setSpeed(Number(e.target.value))}
-                                                        className="w-full h-1 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-brand-mint"
+                                                        className="w-full h-1 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-emerald-400"
                                                     />
                                                 </div>
                                             </div>
@@ -528,20 +528,20 @@ export default function EducationalCodeBlocks() {
                             </div>
 
                             {/* Code Snippet Pane */}
-                            <div className="bg-slate-950 border border-slate-800/80 rounded-3xl overflow-hidden shadow-2xl flex flex-col">
-                                <div className="bg-slate-900/40 px-5 py-4 flex items-center justify-between border-b border-slate-800">
-                                    <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
-                                        <Terminal className="w-3.5 h-3.5 text-brand-mint" />
+                            <div className="bg-zinc-950 border border-white/10 rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+                                <div className="bg-zinc-900/60 px-5 py-3.5 flex items-center justify-between border-b border-white/10">
+                                    <div className="flex items-center gap-2 text-xs font-mono text-zinc-300">
+                                        <Terminal className="w-3.5 h-3.5 text-emerald-400" />
                                         <span className="uppercase tracking-wider">{activeTopic.language} schema</span>
                                     </div>
                                     <button
                                         onClick={handleCopy}
-                                        className="text-xs font-mono text-slate-400 hover:text-brand-mint bg-slate-950 border border-slate-800 hover:border-brand-mint/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
+                                        className="text-xs font-mono text-zinc-300 hover:text-emerald-300 bg-zinc-900 border border-white/10 hover:border-emerald-500/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
                                     >
                                         {copied ? (
                                             <>
-                                                <Check className="w-3.5 h-3.5 text-brand-mint" />
-                                                <span className="text-brand-mint">Copied!</span>
+                                                <Check className="w-3.5 h-3.5 text-emerald-400" />
+                                                <span className="text-emerald-400 font-semibold">Copied!</span>
                                             </>
                                         ) : (
                                             <>
@@ -551,7 +551,7 @@ export default function EducationalCodeBlocks() {
                                         )}
                                     </button>
                                 </div>
-                                <pre className="p-6 overflow-x-auto font-mono text-[11px] text-brand-mint leading-relaxed flex-1 min-h-75 max-h-112.5">
+                                <pre className="p-6 overflow-x-auto font-mono text-[11px] text-emerald-300 leading-relaxed flex-1 min-h-[300px] max-h-[450px] bg-zinc-950/80">
                                     <code>{activeTopic.code}</code>
                                 </pre>
                             </div>

@@ -156,55 +156,55 @@ export default function App() {
 
     return (
         <>
-            <div className={`text-slate-100 font-sans transition-colors duration-300 ${isEmbedded ? 'w-full py-0 px-0' : 'bg-[#0f172a] min-h-screen py-24 px-4 sm:px-6 lg:px-8'}`}>
+            <div className={`text-zinc-100 font-sans transition-colors duration-300 ${isEmbedded ? 'w-full py-0 px-0' : 'bg-[#09090b] min-h-screen py-24 px-4 sm:px-6 lg:px-8'}`}>
 
                 {/* Header Area (only render if not embedded) */}
                 {!isEmbedded && (
                     <div className="max-w-7xl mx-auto text-center mb-16 relative">
-                        <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-12 w-64 h-64 bg-brand-mint/10 rounded-full blur-3xl pointer-events-none"></div>
-                        <div className="inline-flex items-center gap-2 bg-brand-mint/10 text-brand-mint px-4 py-1.5 rounded-full text-xs font-mono mb-4 border border-brand-mint/20">
+                        <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-12 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                        <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 px-4 py-1.5 rounded-full text-xs font-mono mb-4 border border-emerald-500/20">
                             <Sparkles className="w-3.5 h-3.5" />
                             <span>Spectrum UI Library</span>
                         </div>
-                        <h1 className="text-4xl md:text-5xl font-display font-bold bg-clip-text text-transparent bg-linear-to-r from-white via-slate-200 to-slate-400 leading-tight">
+                        <h1 className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-200 to-zinc-400 leading-tight">
                             Custom Component Sandbox
                         </h1>
-                        <p className="text-slate-400 max-w-2xl mx-auto mt-4 text-base md:text-lg leading-relaxed">
+                        <p className="text-zinc-400 max-w-2xl mx-auto mt-4 text-base md:text-lg leading-relaxed">
                             Explore, interact, and integrate beautiful customized React widgets and modular interface elements built for speed and visual excellence.
                         </p>
                     </div>
                 )}
 
                 {loading ? (
-                    <div className="flex flex-col items-center justify-center py-32 gap-3 text-slate-400 font-mono">
-                        <span className="w-8 h-8 rounded-full border-4 border-slate-700 border-t-brand-mint animate-spin"></span>
+                    <div className="flex flex-col items-center justify-center py-32 gap-3 text-zinc-400 font-mono">
+                        <span className="w-8 h-8 rounded-full border-4 border-zinc-700 border-t-emerald-400 animate-spin"></span>
                         <span>Assembling playground modules...</span>
                     </div>
                 ) : (
                     <div className="max-w-7xl mx-auto">
                         {uiComponents.length === 0 ? (
-                            <div className="text-center py-20 bg-slate-900/50 border border-slate-800 rounded-3xl p-12">
-                                <Layers className="w-12 h-12 text-slate-600 mx-auto mb-4" />
-                                <h3 className="text-xl font-bold text-slate-300">No components available</h3>
-                                <p className="text-slate-500 mt-2">The administrator hasn't published any components to the UI Library yet.</p>
+                            <div className="text-center py-20 bg-zinc-900/50 border border-white/10 rounded-3xl p-12">
+                                <Layers className="w-12 h-12 text-zinc-600 mx-auto mb-4" />
+                                <h3 className="text-xl font-bold text-zinc-300">No components available</h3>
+                                <p className="text-zinc-500 mt-2">The administrator hasn't published any components to the UI Library yet.</p>
                             </div>
                         ) : (
-                            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
                                 {/* Left panel: List Sidebar */}
-                                <div className={`lg:col-span-4 bg-slate-900/60 border border-slate-800 rounded-2xl p-4 flex flex-col backdrop-blur-md ${isEmbedded ? 'h-125' : 'h-[calc(100vh-250px)] min-h-125'}`}>
-                                    <div className="relative mb-4">
-                                        <Search className="absolute left-3 top-3 w-4 h-4 text-slate-500" />
+                                <div className={`lg:col-span-4 bg-zinc-900/60 border border-white/10 rounded-2xl p-4 flex flex-col backdrop-blur-xl ${isEmbedded ? 'h-[520px]' : 'h-[calc(100vh-250px)] min-h-[520px]'}`}>
+                                    <div className="relative mb-3">
+                                        <Search className="absolute left-3 top-3 w-4 h-4 text-zinc-500" />
                                         <input
                                             type="text"
                                             placeholder="Search components..."
                                             value={searchQuery}
                                             onChange={e => setSearchQuery(e.target.value)}
-                                            className="w-full pl-9 pr-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 placeholder-slate-500 outline-none focus:border-brand-mint/50 focus:ring-1 focus:ring-brand-mint/30 text-sm transition-all"
+                                            className="w-full pl-9 pr-4 py-2.5 rounded-xl bg-zinc-950/80 border border-white/10 text-zinc-200 placeholder-zinc-500 outline-none focus:border-emerald-500/50 focus:ring-1 focus:ring-emerald-500/30 text-sm transition-all"
                                         />
                                     </div>
 
-                                    <div className="flex-1 overflow-y-auto space-y-1.5 pr-1">
+                                    <div className="flex-1 overflow-y-auto space-y-1.5 pr-1 scrollbar-thin">
                                         {filteredComponents.length > 0 ? (
                                             filteredComponents.map(item => (
                                                 <button
@@ -213,25 +213,25 @@ export default function App() {
                                                         setActiveComponentId(item.id);
                                                         setActiveTab('preview');
                                                     }}
-                                                    className={`w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3 group cursor-pointer ${activeComponentId === item.id
-                                                            ? 'bg-brand-mint/10 border-brand-mint/40 text-white shadow-[0_0_15px_-3px_rgba(79,209,197,0.1)]'
-                                                            : 'bg-slate-950/40 border-transparent hover:bg-slate-900/40 hover:border-slate-800 text-slate-400 hover:text-slate-200'
+                                                    className={`w-full text-left p-3 rounded-xl border transition-all flex items-start gap-3 group cursor-pointer ${activeComponentId === item.id
+                                                            ? 'bg-emerald-500/10 border-emerald-500/30 text-white shadow-[0_0_15px_-3px_rgba(16,185,129,0.2)]'
+                                                            : 'bg-zinc-950/40 border-transparent hover:bg-zinc-800/40 hover:border-white/10 text-zinc-400 hover:text-zinc-200'
                                                         }`}
                                                 >
                                                     <div className={`p-2 rounded-lg transition-colors shrink-0 ${activeComponentId === item.id
-                                                            ? 'bg-brand-mint/20 text-brand-mint'
-                                                            : 'bg-slate-900 text-slate-500 group-hover:text-slate-300'
+                                                            ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
+                                                            : 'bg-zinc-900 text-zinc-500 group-hover:text-zinc-300'
                                                         }`}>
                                                         <Component className="w-4 h-4" />
                                                     </div>
                                                     <div className="truncate flex-1">
                                                         <h3 className="text-sm font-semibold truncate leading-normal">{item.name}</h3>
-                                                        <p className="text-[11px] text-slate-500 truncate mt-0.5">{item.description}</p>
+                                                        <p className="text-[11px] text-zinc-500 truncate mt-0.5">{item.description}</p>
                                                     </div>
                                                 </button>
                                             ))
                                         ) : (
-                                            <div className="text-center py-10 text-slate-500 font-mono text-xs">
+                                            <div className="text-center py-10 text-zinc-500 font-mono text-xs">
                                                 No matching components
                                             </div>
                                         )}
@@ -239,26 +239,26 @@ export default function App() {
                                 </div>
 
                                 {/* Right panel: Active Preview Workspace */}
-                                <div className="lg:col-span-8 space-y-6">
+                                <div className="lg:col-span-8 space-y-5">
                                     {activeComponent && (
                                         <>
                                             {/* Component Intro Header */}
-                                            <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 backdrop-blur-md flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                            <div className="bg-zinc-900/60 border border-white/10 rounded-2xl p-5 sm:p-6 backdrop-blur-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
                                                 <div className="space-y-1">
-                                                    <span className="text-[10px] font-mono bg-slate-950 border border-slate-800 text-slate-500 px-2 py-0.5 rounded uppercase tracking-wider animate-pulse">
-                                                        ID: {activeComponent.id}
+                                                    <span className="text-[10px] font-mono bg-zinc-950 border border-white/10 text-emerald-400 px-2.5 py-0.5 rounded uppercase tracking-wider">
+                                                        COMPONENT // {activeComponent.id}
                                                     </span>
-                                                    <h2 className="text-2xl font-bold text-white tracking-wide">{activeComponent.name}</h2>
-                                                    <p className="text-xs text-slate-400 max-w-xl leading-relaxed">{activeComponent.description}</p>
+                                                    <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">{activeComponent.name}</h2>
+                                                    <p className="text-xs text-zinc-400 max-w-xl leading-relaxed">{activeComponent.description}</p>
                                                 </div>
 
                                                 {/* Tab Switcher */}
-                                                <div className="flex bg-slate-950 border border-slate-800 rounded-lg p-1 shrink-0 self-start md:self-center">
+                                                <div className="flex bg-zinc-950/80 border border-white/10 rounded-xl p-1 shrink-0 self-start md:self-center">
                                                     <button
                                                         onClick={() => setActiveTab('preview')}
-                                                        className={`px-3 py-1.5 rounded-md text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${activeTab === 'preview'
-                                                                ? 'bg-slate-900 text-brand-mint shadow'
-                                                                : 'text-slate-500 hover:text-slate-300'
+                                                        className={`px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${activeTab === 'preview'
+                                                                ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
+                                                                : 'text-zinc-400 hover:text-zinc-200'
                                                             }`}
                                                     >
                                                         <BookOpen className="w-3.5 h-3.5" />
@@ -266,43 +266,43 @@ export default function App() {
                                                     </button>
                                                     <button
                                                         onClick={() => setActiveTab('code')}
-                                                        className={`px-3 py-1.5 rounded-md text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${activeTab === 'code'
-                                                                ? 'bg-slate-900 text-brand-mint shadow'
-                                                                : 'text-slate-500 hover:text-slate-300'
+                                                        className={`px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${activeTab === 'code'
+                                                                ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
+                                                                : 'text-zinc-400 hover:text-zinc-200'
                                                             }`}
                                                     >
                                                         <Terminal className="w-3.5 h-3.5" />
-                                                        Integration Code
+                                                        Import Snippet
                                                     </button>
                                                 </div>
                                             </div>
 
                                             {/* Main Workspace Workspace */}
                                             {activeTab === 'preview' ? (
-                                                <div className="bg-[#222831] border border-slate-800 rounded-3xl overflow-hidden shadow-2xl relative">
+                                                <div className="bg-zinc-950/90 border border-white/10 rounded-2xl overflow-hidden shadow-2xl relative">
                                                     {/* Mini Device Bar */}
-                                                    <div className="bg-slate-950/70 border-b border-slate-800 px-5 py-3.5 flex items-center justify-between">
+                                                    <div className="bg-zinc-900/70 border-b border-white/10 px-5 py-3 flex items-center justify-between">
                                                         <div className="flex items-center gap-2">
-                                                            <div className="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
-                                                            <div className="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
-                                                            <div className="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
-                                                            <span className="text-[10px] font-mono text-slate-500 ml-2">sandbox-shell://{activeComponent.id}</span>
+                                                            <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80"></div>
+                                                            <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80"></div>
+                                                            <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></div>
+                                                            <span className="text-[10px] font-mono text-zinc-500 ml-2">sandbox-shell://{activeComponent.id}</span>
                                                         </div>
-                                                        <div className="text-[10px] font-mono text-slate-400 bg-slate-900/60 border border-slate-800 px-2 py-0.5 rounded flex items-center gap-1">
-                                                            <span className="w-1.5 h-1.5 rounded-full bg-brand-mint animate-pulse"></span> Live Render
+                                                        <div className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded flex items-center gap-1">
+                                                            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Live Render
                                                         </div>
                                                     </div>
 
                                                     {/* Component Render Frame */}
-                                                    <div className="p-8 md:p-12 overflow-y-auto max-h-150 text-slate-200">
+                                                    <div className="p-6 sm:p-10 overflow-y-auto max-h-[500px] text-zinc-200">
                                                         {SelectedComponent ? (
                                                             <div className="w-full flex items-center justify-center">
-                                                                <div className="w-full max-w-2xl bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 shadow-inner">
+                                                                <div className="w-full max-w-2xl bg-white/[0.03] border border-white/10 rounded-2xl p-6 sm:p-8 shadow-inner">
                                                                     <SelectedComponent />
                                                                 </div>
                                                             </div>
                                                         ) : (
-                                                            <div className="text-center py-12 text-slate-500 font-mono text-xs">
+                                                            <div className="text-center py-12 text-zinc-500 font-mono text-xs">
                                                                 Unable to load interactive render mapping
                                                             </div>
                                                         )}
@@ -310,20 +310,20 @@ export default function App() {
                                                 </div>
                                             ) : (
                                                 /* Code Snippet Tab */
-                                                <div className="bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl relative">
-                                                    <div className="bg-slate-900/40 px-5 py-3 flex items-center justify-between border-b border-slate-800">
-                                                        <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
-                                                            <Terminal className="w-3.5 h-3.5 text-brand-mint" />
+                                                <div className="bg-zinc-950 border border-white/10 rounded-2xl overflow-hidden shadow-2xl relative">
+                                                    <div className="bg-zinc-900/60 px-5 py-3 flex items-center justify-between border-b border-white/10">
+                                                        <div className="flex items-center gap-2 text-xs font-mono text-zinc-300">
+                                                            <Terminal className="w-3.5 h-3.5 text-emerald-400" />
                                                             <span>{activeComponent.name.replace(/\s+/g, '')}.tsx</span>
                                                         </div>
                                                         <button
                                                             onClick={handleCopy}
-                                                            className="text-xs font-mono text-slate-400 hover:text-brand-mint bg-slate-950 border border-slate-800 hover:border-brand-mint/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
+                                                            className="text-xs font-mono text-zinc-300 hover:text-emerald-300 bg-zinc-900 border border-white/10 hover:border-emerald-500/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
                                                         >
                                                             {copied ? (
                                                                 <>
-                                                                    <Check className="w-3.5 h-3.5 text-brand-mint" />
-                                                                    <span className="text-brand-mint">Copied!</span>
+                                                                    <Check className="w-3.5 h-3.5 text-emerald-400" />
+                                                                    <span className="text-emerald-400 font-semibold">Copied!</span>
                                                                 </>
                                                             ) : (
                                                                 <>
@@ -333,7 +333,7 @@ export default function App() {
                                                             )}
                                                         </button>
                                                     </div>
-                                                    <pre className="p-6 md:p-8 overflow-x-auto font-mono text-xs text-brand-mint leading-relaxed">
+                                                    <pre className="p-6 overflow-x-auto font-mono text-xs text-emerald-300 leading-relaxed bg-zinc-950/80">
                                                         <code>{getCodeSnippet()}</code>
                                                     </pre>
                                                 </div>
@@ -348,6 +348,7 @@ export default function App() {
                 )}
             </div>
 
+            {!isEmbedded && (
             <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-auto gap-4">
                 {/* Palindrome Checker */}
                 <div className="w-full">
@@ -1215,6 +1216,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     </div>
                 </div>
             </div>
+            )}
         </>
     );
 }
