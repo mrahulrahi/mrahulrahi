@@ -349,6 +349,7 @@ export default function App() {
             </div>
 
             {!isEmbedded && (
+            <>
             <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-auto gap-4">
                 {/* Palindrome Checker */}
                 <div className="w-full">
@@ -1216,6 +1217,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     </div>
                 </div>
             </div>
+            </>
             )}
         </>
     );

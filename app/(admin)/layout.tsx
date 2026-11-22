@@ -1,23 +1,11 @@
 import type { Metadata } from 'next'
-import { Inter, JetBrains_Mono, Space_Grotesk } from 'next/font/google'
 import '@/app/globals.css'
 import { GradientProvider } from '@/app/context/GradientContext';
 import Providers from '../(project)/providers'; // Points to the shared providers
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-sans',
-})
-const jetBrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-mono',
-})
-const spaceGrotesk = Space_Grotesk({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-display',
-})
+
+const inter = { variable: '' };
+const jetBrainsMono = { variable: '' };
+const spaceGrotesk = { variable: '' };
 
 export const metadata: Metadata = {
   title: 'Admin Dashboard',

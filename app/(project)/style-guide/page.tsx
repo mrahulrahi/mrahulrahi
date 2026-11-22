@@ -1,6 +1,5 @@
 'use client'
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
-import { Inter, Space_Grotesk, JetBrains_Mono } from 'next/font/google';
 import Chart from 'chart.js/auto';
 import { Sun, Moon, CheckCircle, Eye, Download, MousePointer, Plus, ArrowUp, ChevronRight, Copy, Github, Twitter, Figma, Search, Edit3, EyeOff, LayoutDashboard, Briefcase, Component as ComponentIcon, PenTool, Calculator, Settings, RefreshCw, Wallet, ArrowUpCircle, Calendar, Bell, Check } from 'lucide-react';
 
@@ -10,9 +9,9 @@ import ListItemTable from "@/app/components/project/ListItemTable";
 import { FaRegHeart, FaHeart, FaRegFaceGrinHearts, FaHeartPulse } from "react-icons/fa6";
 import { SlUserFollow, SlUserUnfollow } from "react-icons/sl";
 
-const inter = Inter({ subsets: ['latin'] });
-const spaceGrotesk = Space_Grotesk({ subsets: ['latin'] });
-const jetBrainsMono = JetBrains_Mono({ subsets: ['latin'] });
+const inter = { className: 'font-sans' };
+const spaceGrotesk = { className: 'font-sans' };
+const jetBrainsMono = { className: 'font-mono' };
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
