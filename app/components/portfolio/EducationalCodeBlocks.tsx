@@ -233,7 +233,7 @@ export default function EducationalCodeBlocks() {
                         <Sparkles className="w-3.5 h-3.5" />
                         <span>Interactive Educational Academy</span>
                     </div>
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-200 to-zinc-400 tracking-tight">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-linear-to-r from-white via-zinc-200 to-zinc-400 tracking-tight">
                         Developer Code Academy
                     </h1>
                     <p className="text-zinc-400 max-w-2xl mx-auto mt-4 text-xs sm:text-sm md:text-base leading-relaxed">
@@ -289,7 +289,7 @@ export default function EducationalCodeBlocks() {
                                     <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                                 </div>
 
-                                <div className="p-6 flex-1 flex flex-col justify-center min-h-[300px]">
+                                <div className="p-6 flex-1 flex flex-col justify-center min-h-75">
                                     {/* Bubble Sort Visualizer */}
                                     {activeTopic.id === 'bubble-sort' && (
                                         <div className="space-y-6 w-full">
@@ -299,7 +299,7 @@ export default function EducationalCodeBlocks() {
                                                     <div
                                                         key={idx}
                                                         style={{ height: `${value}%` }}
-                                                        className="w-8 rounded-t-lg bg-gradient-to-t from-emerald-600 to-emerald-400 text-zinc-950 text-[9px] font-mono font-bold flex items-end justify-center pb-2 transition-all duration-300 shadow-[0_0_10px_rgba(16,185,129,0.25)]"
+                                                        className="w-8 rounded-t-lg bg-linear-to-t from-emerald-600 to-emerald-400 text-zinc-950 text-[9px] font-mono font-bold flex items-end justify-center pb-2 transition-all duration-300 shadow-[0_0_10px_rgba(16,185,129,0.25)]"
                                                     >
                                                         {value}
                                                     </div>
@@ -312,7 +312,7 @@ export default function EducationalCodeBlocks() {
                                                     <div className="flex items-center gap-2">
                                                         <button
                                                             onClick={() => setIsPlaying(prev => !prev)}
-                                                            className="p-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-zinc-950 font-bold transition-all shadow-md flex items-center justify-center cursor-pointer"
+                                                            className="p-2.5 rounded-xl bg-linear-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-zinc-950 font-bold transition-all shadow-md flex items-center justify-center cursor-pointer"
                                                         >
                                                             {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
                                                         </button>
@@ -551,7 +551,7 @@ export default function EducationalCodeBlocks() {
                                         )}
                                     </button>
                                 </div>
-                                <pre className="p-6 overflow-x-auto font-mono text-[11px] text-emerald-300 leading-relaxed flex-1 min-h-[300px] max-h-[450px] bg-zinc-950/80">
+                                <pre className="p-6 overflow-x-auto font-mono text-[11px] text-emerald-300 leading-relaxed flex-1 min-h-75 max-h-112.5 bg-zinc-950/80">
                                     <code>{activeTopic.code}</code>
                                 </pre>
                             </div>

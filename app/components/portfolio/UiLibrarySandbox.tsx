@@ -166,7 +166,7 @@ export default function App() {
                             <Sparkles className="w-3.5 h-3.5" />
                             <span>Spectrum UI Library</span>
                         </div>
-                        <h1 className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-200 to-zinc-400 leading-tight">
+                        <h1 className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-linear-to-r from-white via-zinc-200 to-zinc-400 leading-tight">
                             Custom Component Sandbox
                         </h1>
                         <p className="text-zinc-400 max-w-2xl mx-auto mt-4 text-base md:text-lg leading-relaxed">
@@ -192,7 +192,7 @@ export default function App() {
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
                                 {/* Left panel: List Sidebar */}
-                                <div className={`lg:col-span-4 bg-zinc-900/60 border border-white/10 rounded-2xl p-4 flex flex-col backdrop-blur-xl ${isEmbedded ? 'h-[520px]' : 'h-[calc(100vh-250px)] min-h-[520px]'}`}>
+                                <div className={`lg:col-span-4 bg-zinc-900/60 border border-white/10 rounded-2xl p-4 flex flex-col backdrop-blur-xl ${isEmbedded ? 'h-130' : 'h-[calc(100vh-250px)] min-h-130'}`}>
                                     <div className="relative mb-3">
                                         <Search className="absolute left-3 top-3 w-4 h-4 text-zinc-500" />
                                         <input
@@ -294,10 +294,10 @@ export default function App() {
                                                     </div>
 
                                                     {/* Component Render Frame */}
-                                                    <div className="p-6 sm:p-10 overflow-y-auto max-h-[500px] text-zinc-200">
+                                                    <div className="p-6 sm:p-10 overflow-y-auto max-h-125 text-zinc-200">
                                                         {SelectedComponent ? (
                                                             <div className="w-full flex items-center justify-center">
-                                                                <div className="w-full max-w-2xl bg-white/[0.03] border border-white/10 rounded-2xl p-6 sm:p-8 shadow-inner">
+                                                                <div className="w-full max-w-2xl bg-white/3 border border-white/10 rounded-2xl p-6 sm:p-8 shadow-inner">
                                                                     <SelectedComponent />
                                                                 </div>
                                                             </div>

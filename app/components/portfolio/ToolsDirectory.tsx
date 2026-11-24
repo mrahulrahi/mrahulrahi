@@ -74,7 +74,7 @@ export default function ToolsDirectory({ isEmbedded = false }: ToolsDirectoryPro
                         <Sparkles className="w-3.5 h-3.5" />
                         <span>Interactive Workspace</span>
                     </div>
-                    <h1 className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-200 to-zinc-400 leading-tight">
+                    <h1 className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-linear-to-r from-white via-zinc-200 to-zinc-400 leading-tight">
                         Interactive Web Utilities
                     </h1>
                     <p className="text-zinc-400 max-w-2xl mx-auto mt-4 text-base md:text-lg leading-relaxed">
@@ -118,7 +118,7 @@ export default function ToolsDirectory({ isEmbedded = false }: ToolsDirectoryPro
                                     className="bg-zinc-900/50 border border-white/10 rounded-2xl p-6 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-emerald-500/5 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden backdrop-blur-xl"
                                 >
                                     {/* Subtly Glowing Background Accent on Card Hover */}
-                                    <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+                                    <div className="absolute inset-0 bg-linear-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
 
                                     <div>
                                         <div className="flex items-center justify-between gap-4 mb-4">

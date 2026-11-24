@@ -222,7 +222,7 @@ export default function ProductsPage() {
                                 <button
                                     key={cat}
                                     onClick={() => setSelectedCategory(cat)}
-                                    className={`px-3.5 py-1.5 rounded-xl text-xs font-mono uppercase tracking-wider capitalize whitespace-nowrap transition-all cursor-pointer ${
+                                    className={`px-3.5 py-1.5 rounded-xl text-xs font-mono tracking-wider capitalize whitespace-nowrap transition-all cursor-pointer ${
                                         selectedCategory === cat
                                             ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shadow-[0_0_15px_-3px_rgba(16,185,129,0.2)]'
                                             : 'bg-zinc-900/40 text-zinc-400 hover:text-white border border-white/5 hover:border-white/10'
@@ -280,7 +280,7 @@ export default function ProductsPage() {
                                         {/* Product Details */}
                                         <div className="flex flex-col grow">
                                             <div className="flex items-center justify-between gap-2 mb-3">
-                                                <span className="text-[10px] font-mono font-medium text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20 capitalize truncate max-w-[140px]">
+                                                <span className="text-[10px] font-mono font-medium text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20 capitalize truncate max-w-35">
                                                     {product.category}
                                                 </span>
                                                 <span className="text-sm font-mono font-bold text-white">
