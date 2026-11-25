@@ -193,8 +193,8 @@ export default function FooterSection() {
   return (
     <footer id="contact" className="relative w-full pt-20 overflow-hidden bg-[#09090b]">
       {/* Dynamic Background Glows */}
-      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-transparent blur-[140px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-20 right-10 w-[500px] h-[300px] bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute top-10 left-1/2 -translate-x-1/2 w-175 h-87.5 bg-linear-to-r from-emerald-500/15 via-teal-500/10 to-transparent blur-[140px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-20 right-10 w-125 h-75 bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none" />
 
       {/* ========================================================
           1. HEROIC CONTACT & COLLABORATION CARD
@@ -205,10 +205,10 @@ export default function FooterSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6 }}
-          className="relative rounded-3xl bg-gradient-to-b from-zinc-900/90 via-zinc-950/90 to-black/95 border border-white/10 p-6 sm:p-10 lg:p-12 backdrop-blur-2xl shadow-2xl overflow-hidden"
+          className="relative rounded-3xl bg-linear-to-b from-zinc-900/90 via-zinc-950/90 to-black/95 border border-white/10 p-6 sm:p-10 lg:p-12 backdrop-blur-2xl shadow-2xl overflow-hidden"
         >
           {/* Top Edge Ambient Highlight */}
-          <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-emerald-400 to-transparent opacity-80" />
+          <div className="absolute inset-x-0 top-0 h-0.5 bg-linear-to-r from-transparent via-emerald-400 to-transparent opacity-80" />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
             {/* Left Column: Value Proposition & Direct Contact Hub */}
@@ -225,7 +225,7 @@ export default function FooterSection() {
 
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold font-display tracking-tight text-white mb-4 leading-[1.12]">
                   Got an idea?{' '}
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-300">
+                  <span className="text-transparent bg-clip-text bg-linear-to-r from-emerald-400 via-teal-300 to-cyan-300">
                     Let's make it real.
                   </span>
                 </h2>
@@ -238,7 +238,7 @@ export default function FooterSection() {
               {/* Direct Info Pills */}
               <div className="space-y-3 text-xs font-mono">
                 {/* Email with 1-click Copy */}
-                <div className="flex items-center justify-between p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-emerald-500/30 transition-all group">
+                <div className="flex items-center justify-between p-3.5 rounded-2xl bg-white/3 border border-white/10 hover:border-emerald-500/30 transition-all group">
                   <div className="flex items-center gap-3">
                     <span className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                       <Mail size={16} />
@@ -260,7 +260,7 @@ export default function FooterSection() {
 
                 {/* Response Speed & Local Time */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <div className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-slate-300">
+                  <div className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white/3 border border-white/10 text-slate-300">
                     <Zap size={16} className="text-emerald-400 shrink-0" />
                     <div>
                       <p className="text-[10px] text-slate-500 uppercase tracking-wider">Response Time</p>
@@ -268,7 +268,7 @@ export default function FooterSection() {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-slate-300">
+                  <div className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white/3 border border-white/10 text-slate-300">
                     <Clock size={16} className="text-teal-400 shrink-0" />
                     <div>
                       <p className="text-[10px] text-slate-500 uppercase tracking-wider">India (IST)</p>
@@ -289,7 +289,7 @@ export default function FooterSection() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={s.name}
-                      className={`w-11 h-11 rounded-2xl bg-white/[0.03] border border-white/10 flex items-center justify-center text-slate-300 transition-all duration-300 hover:scale-110 hover:shadow-lg ${s.color}`}
+                      className={`w-11 h-11 rounded-2xl bg-white/3 border border-white/10 flex items-center justify-center text-slate-300 transition-all duration-300 hover:scale-110 hover:shadow-lg ${s.color}`}
                       title={s.handle}
                     >
                       {s.icon}
@@ -481,7 +481,7 @@ export default function FooterSection() {
             {/* Brand Column (Col 1-5) */}
             <div className="lg:col-span-5 space-y-4">
               <Link href="/portfolio-tw" className="flex items-center gap-3 group">
-                <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-400 p-2 flex items-center justify-center shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-2xl bg-linear-to-tr from-emerald-500 to-teal-400 p-2 flex items-center justify-center shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
                   <Image src="/logo.svg" alt="Rahul Maurya" width={32} height={32} className="w-full h-full object-contain filter invert" />
                 </div>
                 <div>
